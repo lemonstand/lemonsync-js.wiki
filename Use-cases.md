@@ -3,7 +3,7 @@
 
 | Case                       | Local theme   | Remote theme  | Direction     |
 | -------------------------- | ------------- | ------------- | ------------- |
-| Upload new theme           | Yes           | No (blank)    | Up            |
+| [ ] Upload new theme           | Yes           | No (blank)    | Up            |
 | Sync existing theme        | Yes           | Yes           | Up            |
 | Sync existing theme        | Yes           | Yes           | Down          |
 | Replace existing theme     | Yes           | Yes           | Up            |
