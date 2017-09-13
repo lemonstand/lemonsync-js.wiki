@@ -6,10 +6,10 @@
 | Upload new theme           | Yes           | No (blank)    | Up            |
 | Sync existing theme        | Yes           | Yes           | Up            |
 | Sync existing theme        | Yes           | Yes           | Down          |
-| Sync existing theme        | No            | Yes           | Down          |
+| Sync existing theme        | No (blank)    | Yes           | Down          |
 | Replace existing theme     | Yes           | Yes           | Up            |
 | Replace existing theme     | Yes           | Yes           | Down (?)      |
-| Replace existing theme     | No            | Yes           | Down (?)      |
+| Replace existing theme     | No (blank)    | Yes           | Down (?)      |
 
 
 ## Configuration tests
